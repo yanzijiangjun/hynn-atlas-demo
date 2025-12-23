@@ -10,3 +10,5 @@ Console.WriteLine($"标识号：{Hyn_标识}");
 Console.WriteLine("✅ Hyn演示运行成功！");
 
 Console.ReadKey(); // 防止闪退
+//Raw data
+hynn-101
